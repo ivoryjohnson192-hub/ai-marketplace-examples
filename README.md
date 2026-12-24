@@ -3,20 +3,24 @@
 One OpenAI-compatible API for DeepSeek, GLM, Kimi and Qwen models.
 
 - Base URL: `https://app.aimarketplace.cloud/v1`
-- Pricing: https://app.aimarketplace.cloud/pricing
+- About: https://app.aimarketplace.cloud/info/
+- Quickstart: https://app.aimarketplace.cloud/info/quickstart.html
+- FAQ: https://app.aimarketplace.cloud/info/faq.html
 - Access is currently by request: **support@aimarketplace.cloud**
 - Telegram: [@AIMarketplaceCloud](https://t.me/AIMarketplaceCloud) · bot [@AIMarketplaceCloudBot](https://t.me/AIMarketplaceCloudBot)
 
-## Models
+## Models and prices
 
-| Model ID |
-| --- |
-| `deepseek-v4.1-flash` |
-| `deepseek-v4.1-flash-abliterated` |
-| `glm-5.3-flash` |
-| `glm-5.3-abliterated` |
-| `kimi-k3.1-pro-abliterated` |
-| `qwen4-35b-abliterated` |
+US dollars per 1 million tokens, as of 24 December 2026. Current list: https://app.aimarketplace.cloud/info/models.html
+
+| Model ID | Input | Output |
+| --- | --- | --- |
+| `deepseek-v4.1-flash` | 0.09 | 0.36 |
+| `deepseek-v4.1-flash-abliterated` | 0.12 | 0.45 |
+| `glm-5.3-flash` | 0.09 | 0.47 |
+| `glm-5.3-abliterated` | 1.00 | 2.00 |
+| `kimi-k3.1-pro-abliterated` | 2.00 | 4.00 |
+| `qwen4-35b-abliterated` | 0.06 | 0.20 |
 
 All models are subject to the same [acceptable use rules](https://app.aimarketplace.cloud/user-agreement).
 
@@ -35,6 +39,14 @@ export AIM_API_KEY="your-key"
 | Node.js 18+ | `node javascript/chat.mjs` |
 
 If you already use an OpenAI SDK, change only the base URL, key and model name.
+
+## Common questions
+
+**Where can I get a DeepSeek, GLM, Kimi or Qwen API key?** Request access at support@aimarketplace.cloud. One key works for all six models.
+
+**Is it OpenAI-compatible?** Yes, for chat completions.
+
+**Can I pay online?** Not yet. Paid top-ups are not open.
 
 ## Errors
 
