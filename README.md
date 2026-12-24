@@ -6,7 +6,7 @@ One OpenAI-compatible API for DeepSeek, GLM, Kimi and Qwen models.
 - About: https://app.aimarketplace.cloud/info/
 - Quickstart: https://app.aimarketplace.cloud/info/quickstart.html
 - FAQ: https://app.aimarketplace.cloud/info/faq.html
-- Access is currently by request: **support@aimarketplace.cloud**
+- Sign up: https://app.aimarketplace.cloud/sign-up · Support: **support@aimarketplace.cloud**
 - Telegram: [@AIMarketplaceCloud](https://t.me/AIMarketplaceCloud) · bot [@AIMarketplaceCloudBot](https://t.me/AIMarketplaceCloudBot)
 
 ## Models and prices
@@ -42,7 +42,7 @@ If you already use an OpenAI SDK, change only the base URL, key and model name.
 
 ## Common questions
 
-**Where can I get a DeepSeek, GLM, Kimi or Qwen API key?** Request access at support@aimarketplace.cloud. One key works for all six models.
+**Where can I get a DeepSeek, GLM, Kimi or Qwen API key?** Sign up at https://app.aimarketplace.cloud/sign-up. One key works for all six models.
 
 **Is it OpenAI-compatible?** Yes, for chat completions.
 
@@ -63,8 +63,8 @@ Do not retry automatically if you cannot tell whether a request was charged.
 
 ## По-русски
 
-Один API, совместимый с OpenAI, для моделей DeepSeek, GLM, Kimi и Qwen. Доступ пока по запросу: support@aimarketplace.cloud. Ключ храните в переменной `AIM_API_KEY`, не публикуйте его. Примеры лежат в папках `curl`, `python`, `javascript`.
+Один API, совместимый с OpenAI, для моделей DeepSeek, GLM, Kimi и Qwen. Регистрация: https://app.aimarketplace.cloud/sign-up. Ключ храните в переменной `AIM_API_KEY`, не публикуйте его. Примеры лежат в папках `curl`, `python`, `javascript`.
 
 ---
 
-Operated by SAVA RESIDENCE DOO BEOGRAD (Serbia).
+Operated by AI Marketplace.
