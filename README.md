@@ -1,12 +1,15 @@
 # AI Marketplace — API examples
 
+![AI Marketplace — OpenAI-compatible API examples](./repo-social-preview.png)
+
 One OpenAI-compatible API for DeepSeek, GLM, Kimi and Qwen models.
 
 - Base URL: `https://app.aimarketplace.cloud/v1`
 - About: https://app.aimarketplace.cloud/info/
 - Quickstart: https://app.aimarketplace.cloud/info/quickstart.html
 - FAQ: https://app.aimarketplace.cloud/info/faq.html
-- Sign up: https://app.aimarketplace.cloud/sign-up · Support: **support@aimarketplace.cloud**
+- Create an account and API key: https://app.aimarketplace.cloud/sign-up
+- USDT payment options: https://app.aimarketplace.cloud/pay · Support: **support@aimarketplace.cloud**
 - Telegram: [@AIMarketplaceCloud](https://t.me/AIMarketplaceCloud) · bot [@AIMarketplaceCloudBot](https://t.me/AIMarketplaceCloudBot)
 
 ## Models and prices
@@ -46,7 +49,7 @@ If you already use an OpenAI SDK, change only the base URL, key and model name.
 
 **Is it OpenAI-compatible?** Yes, for chat completions.
 
-**Can I pay online?** Not yet. Paid top-ups are not open.
+**Where are USDT payment options?** See https://app.aimarketplace.cloud/pay for the available network and amount options. Follow the exact details shown there. Paid API requests require available credit.
 
 ## Errors
 
@@ -63,8 +66,9 @@ Do not retry automatically if you cannot tell whether a request was charged.
 
 ## По-русски
 
-Один API, совместимый с OpenAI, для моделей DeepSeek, GLM, Kimi и Qwen. Регистрация: https://app.aimarketplace.cloud/sign-up. Ключ храните в переменной `AIM_API_KEY`, не публикуйте его. Примеры лежат в папках `curl`, `python`, `javascript`.
+Один API, совместимый с OpenAI, для моделей DeepSeek, GLM, Kimi и Qwen. Регистрация: https://app.aimarketplace.cloud/sign-up. Ключ храните в переменной `AIM_API_KEY`, не публикуйте его. Примеры лежат в папках `curl`, `python`, `javascript`. Варианты пополнения USDT: https://app.aimarketplace.cloud/pay.
 
 ---
 
 Operated by AI Marketplace.
+
